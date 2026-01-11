@@ -1,0 +1,4 @@
+baseURL = 'https://nexora-solutionske.github.io/Nexoraweb-ms-blog/'
+languageCode = 'en-us'
+title = 'My New Hugo Site'
+theme = 'ananke'
